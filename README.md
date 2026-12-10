@@ -12,7 +12,7 @@ Maintained by [302 Digital](https://302.digital).
 
 | Module | Description |
 |---|---|
-| [`l10n_az`](l10n_az) | Chart template `az`: 196 accounts in 54 groups (3 official digits + 2 subaccount digits), VAT 18% / 0% / exempt, reverse charge, withholding taxes, 4 fiscal positions, VAT return report |
+| [`l10n_az`](l10n_az) | Chart template `az`: 194 accounts in 54 groups (3 official digits + 2 subaccount digits), VAT 18% / 0% / exempt, reverse charge, withholding taxes, 4 fiscal positions, VAT return report |
 
 The chart follows the unified chart of accounts for commercial organisations
 (Ministry of Finance order İ-38 of 18.04.2006, edition of Collegium decision
