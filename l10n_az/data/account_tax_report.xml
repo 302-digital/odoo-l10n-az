@@ -11,7 +11,6 @@
         <field name="name">VAT Return (ƏDV bəyannaməsi)</field>
         <field name="root_report_id" ref="account.generic_tax_report"/>
         <field name="country_id" ref="base.az"/>
-        <field name="filter_fiscal_position" eval="True"/>
         <field name="availability_condition">country</field>
         <field name="column_ids">
             <record id="tax_report_vat_col_net" model="account.report.column">
@@ -49,12 +48,12 @@
                             <record id="tax_report_vat_a1_net" model="account.report.expression">
                                 <field name="label">net</field>
                                 <field name="engine">tax_tags</field>
-                                <field name="formula">AZ sale 18 base</field>
+                                <field name="formula">-AZ sale 18 base</field>
                             </record>
                             <record id="tax_report_vat_a1_tax" model="account.report.expression">
                                 <field name="label">tax</field>
                                 <field name="engine">tax_tags</field>
-                                <field name="formula">AZ sale 18 tax</field>
+                                <field name="formula">-AZ sale 18 tax</field>
                             </record>
                         </field>
                     </record>
@@ -65,7 +64,7 @@
                             <record id="tax_report_vat_a2_net" model="account.report.expression">
                                 <field name="label">net</field>
                                 <field name="engine">tax_tags</field>
-                                <field name="formula">AZ sale 0 base</field>
+                                <field name="formula">-AZ sale 0 base</field>
                             </record>
                         </field>
                     </record>
@@ -76,7 +75,7 @@
                             <record id="tax_report_vat_a3_net" model="account.report.expression">
                                 <field name="label">net</field>
                                 <field name="engine">tax_tags</field>
-                                <field name="formula">AZ sale exempt base</field>
+                                <field name="formula">-AZ sale exempt base</field>
                             </record>
                         </field>
                     </record>
@@ -92,7 +91,7 @@
                             <record id="tax_report_vat_a4_tax" model="account.report.expression">
                                 <field name="label">tax</field>
                                 <field name="engine">tax_tags</field>
-                                <field name="formula">AZ rc tax</field>
+                                <field name="formula">-AZ rc tax</field>
                             </record>
                         </field>
                     </record>
@@ -201,7 +200,7 @@
                     <record id="tax_report_wht_nonresident_tax" model="account.report.expression">
                         <field name="label">tax</field>
                         <field name="engine">tax_tags</field>
-                        <field name="formula">AZ wht nonresident tax</field>
+                        <field name="formula">-AZ wht nonresident tax</field>
                     </record>
                 </field>
             </record>
@@ -217,7 +216,7 @@
                     <record id="tax_report_wht_dividend_tax" model="account.report.expression">
                         <field name="label">tax</field>
                         <field name="engine">tax_tags</field>
-                        <field name="formula">AZ wht dividend tax</field>
+                        <field name="formula">-AZ wht dividend tax</field>
                     </record>
                 </field>
             </record>
@@ -233,7 +232,7 @@
                     <record id="tax_report_wht_interest_tax" model="account.report.expression">
                         <field name="label">tax</field>
                         <field name="engine">tax_tags</field>
-                        <field name="formula">AZ wht interest tax</field>
+                        <field name="formula">-AZ wht interest tax</field>
                     </record>
                 </field>
             </record>
@@ -249,7 +248,7 @@
                     <record id="tax_report_wht_rent_tax" model="account.report.expression">
                         <field name="label">tax</field>
                         <field name="engine">tax_tags</field>
-                        <field name="formula">AZ wht rent tax</field>
+                        <field name="formula">-AZ wht rent tax</field>
                     </record>
                 </field>
             </record>

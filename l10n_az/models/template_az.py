@@ -18,8 +18,6 @@ class AccountChartTemplate(models.AbstractModel):
             "code_digits": "5",
             "property_account_receivable_id": "az21100",
             "property_account_payable_id": "az53100",
-            "property_account_income_categ_id": "az60100",
-            "property_account_expense_categ_id": "az72100",
         }
 
     @template("az", "res.company")
@@ -27,6 +25,8 @@ class AccountChartTemplate(models.AbstractModel):
         return {
             self.env.company.id: {
                 "account_fiscal_country_id": "base.az",
+                "income_account_id": "az60100",
+                "expense_account_id": "az72100",
                 "bank_account_code_prefix": "223",
                 "cash_account_code_prefix": "221",
                 "transfer_account_code_prefix": "222",
@@ -46,6 +46,10 @@ class AccountChartTemplate(models.AbstractModel):
     @template("az", "account.journal")
     def _get_az_account_journal(self):
         return {
-            "cash": {"default_account_id": "az22100"},
+            "cash": {
+                "name": self.env._("Cash"),
+                "type": "cash",
+                "default_account_id": "az22100",
+            },
             "bank": {"default_account_id": "az22300"},
         }

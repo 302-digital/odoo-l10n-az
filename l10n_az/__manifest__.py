@@ -3,11 +3,9 @@
     "name": "Azerbaijan - Accounting",
     "summary": "Chart of accounts of the Ministry of Finance of Azerbaijan (commercial "
     "organisations), VAT taxes and fiscal positions, names in az / ru / en",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Accounting/Localizations/Account Charts",
     "author": "302 Digital",
-    "maintainer": "302 Digital",
-    "website": "https://302.digital",
     "license": "LGPL-3",
     "countries": ["az"],
     "depends": ["account"],
