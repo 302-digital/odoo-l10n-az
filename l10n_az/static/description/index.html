@@ -1,0 +1,89 @@
+<section class="container">
+    <div class="row">
+        <div class="col-md-12 text-center">
+            <h2 style="color:#1E3A5F;">Azerbaijan - Accounting</h2>
+            <h4 class="text-muted">The unified chart of accounts of the Ministry of Finance of the Republic of Azerbaijan, VAT taxes, fiscal positions and a VAT return, in Azerbaijani, Russian and English</h4>
+        </div>
+    </div>
+</section>
+
+<section class="container" style="margin-top:24px;">
+    <div class="row">
+        <div class="col-md-12">
+            <p>
+                Odoo does not ship an Azerbaijani localization. This module adds one as a
+                standard chart template: pick <b>Azerbaijan (MinFin unified chart)</b> in the
+                accounting settings of a company whose country is Azerbaijan, and Odoo creates
+                the accounts, taxes, fiscal positions and journals for you.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="container" style="margin-top:16px;">
+    <div class="row">
+        <div class="col-md-6">
+            <h3 style="color:#1E3A5F;">Chart of accounts</h3>
+            <ul>
+                <li>Based on the unified chart of accounts for commercial organisations (Ministry of Finance order İ-38 of 18.04.2006, edition of Collegium decision Q-01 of 30.01.2017).</li>
+                <li>196 accounts in 54 groups. Odoo code = 3 official digits + 2 subaccount digits (for example <code>21100</code> receivables from customers, <code>53100</code> payables to suppliers).</li>
+                <li>Receivable, payable, income, expense, bank, cash, transfer, suspense and exchange-difference accounts are set on the company automatically.</li>
+            </ul>
+        </div>
+        <div class="col-md-6">
+            <h3 style="color:#1E3A5F;">Taxes</h3>
+            <ul>
+                <li>VAT 18% on sales and purchases, VAT 0% (export), VAT exempt.</li>
+                <li>Reverse-charge VAT 18% on services of non-residents.</li>
+                <li>Withholding taxes: 10% non-residents, 10% dividends, 10% interest, 14% rent paid to individuals.</li>
+                <li>Tax groups with VAT receivable / payable accounts.</li>
+            </ul>
+        </div>
+    </div>
+    <div class="row" style="margin-top:16px;">
+        <div class="col-md-6">
+            <h3 style="color:#1E3A5F;">Fiscal positions</h3>
+            <ul>
+                <li><b>Resident, VAT payer</b> (applied automatically to Azerbaijani partners).</li>
+                <li><b>Resident, simplified tax</b> and <b>Individual</b>: input VAT 18% becomes VAT exempt.</li>
+                <li><b>Non-resident</b>: sales VAT 18% becomes 0%, purchases switch to reverse charge.</li>
+            </ul>
+        </div>
+        <div class="col-md-6">
+            <h3 style="color:#1E3A5F;">VAT return</h3>
+            <ul>
+                <li>A tax report (ƏDV bəyannaməsi) with output VAT by kind of supply, deductible input VAT, reverse charge, the VAT payable and withholding taxes.</li>
+                <li>Row codes follow the logic of the return; please check them against the current official form before filing.</li>
+            </ul>
+        </div>
+    </div>
+    <div class="row" style="margin-top:16px;">
+        <div class="col-md-12">
+            <h3 style="color:#1E3A5F;">Languages</h3>
+            <p>Account, group, tax and fiscal position names, and the VAT return, are translated into Azerbaijani and Russian. Install those languages in Odoo to see them.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container" style="margin-top:16px;">
+    <div class="row">
+        <div class="col-md-12">
+            <h3 style="color:#1E3A5F;">Installation</h3>
+            <ol>
+                <li>Install the module (it depends only on <code>account</code>).</li>
+                <li>Set the company country to Azerbaijan and its currency to AZN.</li>
+                <li>Go to <i>Accounting / Invoicing &rarr; Configuration &rarr; Settings &rarr; Fiscal Localization</i>, choose <b>Azerbaijan (MinFin unified chart)</b> and save. This must be done before any journal entry is posted in the company.</li>
+            </ol>
+        </div>
+    </div>
+</section>
+
+<section class="container" style="margin-top:24px;">
+    <div class="row">
+        <div class="col-md-12 text-center" style="background:#1E3A5F; color:#ffffff; padding:24px; border-radius:8px;">
+            <h3 style="color:#ffffff;">Implementation and support in Azerbaijan</h3>
+            <p style="color:#ffffff;">This module is maintained by <b>302 Digital</b>. We implement and customise Odoo for companies in Azerbaijan.</p>
+            <a href="https://302.digital" target="_blank" style="color:#00B5E2; font-size:18px;"><b>302.digital</b></a>
+        </div>
+    </div>
+</section>

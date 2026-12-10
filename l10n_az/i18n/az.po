@@ -1,0 +1,120 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo 18.0 l10n_az\n"
+"Language: az_AZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: 302 Digital\n"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_a
+msgid "A. Taxable operations and output VAT"
+msgstr "A. Vergiyə cəlb olunan əməliyyatlar və çıxış ƏDV-si"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_a1
+msgid "A1. Supplies taxed at 18%"
+msgstr "A1. 18% ilə vergiyə cəlb olunan təchizatlar"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_a2
+msgid "A2. Zero-rated supplies (export)"
+msgstr "A2. Sıfır dərəcəli təchizatlar (ixrac)"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_a3
+msgid "A3. VAT-exempt supplies"
+msgstr "A3. ƏDV-dən azad təchizatlar"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_a4
+msgid "A4. Services of non-residents, reverse charge"
+msgstr "A4. Qeyri-rezidentlərin xidmətləri, əks cəlb (reverse charge)"
+
+#. module: l10n_az
+#: model:ir.model,name:l10n_az.model_account_chart_template
+msgid "Account Chart Template"
+msgstr "Hesablar planının şablonu"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_b
+msgid "B. Purchases and deductible input VAT"
+msgstr "B. Alışlar və çıxılan giriş ƏDV-si"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_b1
+msgid "B1. Purchases with VAT 18%"
+msgstr "B1. 18% ƏDV ilə alışlar"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_b2
+msgid "B2. Reverse-charge VAT deductible"
+msgstr "B2. Əks cəlb üzrə çıxılan ƏDV"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_b3
+msgid "B3. Purchases without VAT"
+msgstr "B3. ƏDV-siz alışlar"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_vat_c
+msgid "C. VAT payable (negative: refundable)"
+msgstr "C. Ödənilməli ƏDV (mənfi: geri qaytarılan)"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_wht_dividend
+msgid "Dividends, 10%"
+msgstr "Dividendlər, 10%"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_wht_interest
+msgid "Interest, 10%"
+msgstr "Faizlər, 10%"
+
+#. module: l10n_az
+#: model:account.report.column,name:l10n_az.tax_report_vat_col_net
+msgid "Net"
+msgstr "Xalis məbləğ"
+
+#. module: l10n_az
+#: model:account.report.column,name:l10n_az.tax_report_wht_col_net
+msgid "Paid amount"
+msgstr "Ödənilmiş məbləğ"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_wht_nonresident
+msgid "Payments to non-residents, 10%"
+msgstr "Qeyri-rezidentlərə ödənişlər, 10%"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_wht_rent
+msgid "Rent paid to individuals, 14%"
+msgstr "Fiziki şəxslərə ödənilən icarə, 14%"
+
+#. module: l10n_az
+#: model:account.report.line,name:l10n_az.tax_report_wht_total
+msgid "Total withheld"
+msgstr "Cəmi tutulub"
+
+#. module: l10n_az
+#: model:account.report.column,name:l10n_az.tax_report_vat_col_tax
+msgid "VAT"
+msgstr "ƏDV"
+
+#. module: l10n_az
+#: model:account.report,name:l10n_az.tax_report_vat
+msgid "VAT Return (ƏDV bəyannaməsi)"
+msgstr "ƏDV bəyannaməsi"
+
+#. module: l10n_az
+#: model:account.report.column,name:l10n_az.tax_report_wht_col_tax
+msgid "Withheld"
+msgstr "Tutulub"
+
+#. module: l10n_az
+#: model:account.report,name:l10n_az.tax_report_wht
+msgid "Withholding Taxes (ödəmə mənbəyində)"
+msgstr "Ödəmə mənbəyində vergilər"

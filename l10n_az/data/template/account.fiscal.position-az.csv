@@ -1,0 +1,6 @@
+"id","sequence","name","auto_apply","country_id","note","tax_ids/tax_src_id","tax_ids/tax_dest_id","name@ru_RU","name@az_AZ"
+"az_fp_resident_vat","10","Resident, VAT payer","1","base.az","","","","Резидент, плательщик НДС","Rezident, ƏDV ödəyicisi"
+"az_fp_resident_simplified","20","Resident, simplified tax","0","","","az_vat_purchase_18","az_vat_purchase_exempt","Резидент, упрощённый налог","Rezident, sadələşdirilmiş vergi"
+"az_fp_individual","30","Individual (natural person)","0","","","az_vat_purchase_18","az_vat_purchase_exempt","Физическое лицо","Fiziki şəxs"
+"az_fp_non_resident","40","Non-resident","1","","","az_vat_sale_18","az_vat_sale_0","Нерезидент","Qeyri-rezident"
+"","","","","","","az_vat_purchase_18","az_vat_purchase_rc_18","",""

@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+    VAT return (ƏDV bəyannaməsi) for Azerbaijan. Rows follow the logic of the return:
+    output VAT by kind of supply, deductible input VAT, VAT payable. Official line
+    numbers of the current form are to be checked against the current official form;
+    the row codes below are ours. Tags are generated from the tax_tags formulas and
+    referenced by the taxes in data/template/account.tax-az.csv.
+    -->
+    <record id="tax_report_vat" model="account.report">
+        <field name="name">VAT Return (ƏDV bəyannaməsi)</field>
+        <field name="root_report_id" ref="account.generic_tax_report"/>
+        <field name="country_id" ref="base.az"/>
+        <field name="filter_fiscal_position" eval="True"/>
+        <field name="availability_condition">country</field>
+        <field name="column_ids">
+            <record id="tax_report_vat_col_net" model="account.report.column">
+                <field name="name">Net</field>
+                <field name="expression_label">net</field>
+            </record>
+            <record id="tax_report_vat_col_tax" model="account.report.column">
+                <field name="name">VAT</field>
+                <field name="expression_label">tax</field>
+            </record>
+        </field>
+        <field name="line_ids">
+            <!-- A. Output VAT -->
+            <record id="tax_report_vat_a" model="account.report.line">
+                <field name="name">A. Taxable operations and output VAT</field>
+                <field name="code">AZ_VAT_A</field>
+                <field name="hierarchy_level">0</field>
+                <field name="expression_ids">
+                    <record id="tax_report_vat_a_net" model="account.report.expression">
+                        <field name="label">net</field>
+                        <field name="engine">aggregation</field>
+                        <field name="formula">AZ_VAT_A1.net + AZ_VAT_A2.net + AZ_VAT_A3.net + AZ_VAT_A4.net</field>
+                    </record>
+                    <record id="tax_report_vat_a_tax" model="account.report.expression">
+                        <field name="label">tax</field>
+                        <field name="engine">aggregation</field>
+                        <field name="formula">AZ_VAT_A1.tax + AZ_VAT_A4.tax</field>
+                    </record>
+                </field>
+                <field name="children_ids">
+                    <record id="tax_report_vat_a1" model="account.report.line">
+                        <field name="name">A1. Supplies taxed at 18%</field>
+                        <field name="code">AZ_VAT_A1</field>
+                        <field name="expression_ids">
+                            <record id="tax_report_vat_a1_net" model="account.report.expression">
+                                <field name="label">net</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ sale 18 base</field>
+                            </record>
+                            <record id="tax_report_vat_a1_tax" model="account.report.expression">
+                                <field name="label">tax</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ sale 18 tax</field>
+                            </record>
+                        </field>
+                    </record>
+                    <record id="tax_report_vat_a2" model="account.report.line">
+                        <field name="name">A2. Zero-rated supplies (export)</field>
+                        <field name="code">AZ_VAT_A2</field>
+                        <field name="expression_ids">
+                            <record id="tax_report_vat_a2_net" model="account.report.expression">
+                                <field name="label">net</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ sale 0 base</field>
+                            </record>
+                        </field>
+                    </record>
+                    <record id="tax_report_vat_a3" model="account.report.line">
+                        <field name="name">A3. VAT-exempt supplies</field>
+                        <field name="code">AZ_VAT_A3</field>
+                        <field name="expression_ids">
+                            <record id="tax_report_vat_a3_net" model="account.report.expression">
+                                <field name="label">net</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ sale exempt base</field>
+                            </record>
+                        </field>
+                    </record>
+                    <record id="tax_report_vat_a4" model="account.report.line">
+                        <field name="name">A4. Services of non-residents, reverse charge</field>
+                        <field name="code">AZ_VAT_A4</field>
+                        <field name="expression_ids">
+                            <record id="tax_report_vat_a4_net" model="account.report.expression">
+                                <field name="label">net</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ rc base</field>
+                            </record>
+                            <record id="tax_report_vat_a4_tax" model="account.report.expression">
+                                <field name="label">tax</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ rc tax</field>
+                            </record>
+                        </field>
+                    </record>
+                </field>
+            </record>
+            <!-- B. Input VAT -->
+            <record id="tax_report_vat_b" model="account.report.line">
+                <field name="name">B. Purchases and deductible input VAT</field>
+                <field name="code">AZ_VAT_B</field>
+                <field name="hierarchy_level">0</field>
+                <field name="expression_ids">
+                    <record id="tax_report_vat_b_net" model="account.report.expression">
+                        <field name="label">net</field>
+                        <field name="engine">aggregation</field>
+                        <field name="formula">AZ_VAT_B1.net + AZ_VAT_B3.net</field>
+                    </record>
+                    <record id="tax_report_vat_b_tax" model="account.report.expression">
+                        <field name="label">tax</field>
+                        <field name="engine">aggregation</field>
+                        <field name="formula">AZ_VAT_B1.tax + AZ_VAT_B2.tax</field>
+                    </record>
+                </field>
+                <field name="children_ids">
+                    <record id="tax_report_vat_b1" model="account.report.line">
+                        <field name="name">B1. Purchases with VAT 18%</field>
+                        <field name="code">AZ_VAT_B1</field>
+                        <field name="expression_ids">
+                            <record id="tax_report_vat_b1_net" model="account.report.expression">
+                                <field name="label">net</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ purchase 18 base</field>
+                            </record>
+                            <record id="tax_report_vat_b1_tax" model="account.report.expression">
+                                <field name="label">tax</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ purchase 18 tax</field>
+                            </record>
+                        </field>
+                    </record>
+                    <record id="tax_report_vat_b2" model="account.report.line">
+                        <field name="name">B2. Reverse-charge VAT deductible</field>
+                        <field name="code">AZ_VAT_B2</field>
+                        <field name="expression_ids">
+                            <record id="tax_report_vat_b2_tax" model="account.report.expression">
+                                <field name="label">tax</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ rc deductible tax</field>
+                            </record>
+                        </field>
+                    </record>
+                    <record id="tax_report_vat_b3" model="account.report.line">
+                        <field name="name">B3. Purchases without VAT</field>
+                        <field name="code">AZ_VAT_B3</field>
+                        <field name="expression_ids">
+                            <record id="tax_report_vat_b3_net" model="account.report.expression">
+                                <field name="label">net</field>
+                                <field name="engine">tax_tags</field>
+                                <field name="formula">AZ purchase exempt base</field>
+                            </record>
+                        </field>
+                    </record>
+                </field>
+            </record>
+            <!-- C. Result -->
+            <record id="tax_report_vat_c" model="account.report.line">
+                <field name="name">C. VAT payable (negative: refundable)</field>
+                <field name="code">AZ_VAT_C</field>
+                <field name="hierarchy_level">0</field>
+                <field name="expression_ids">
+                    <record id="tax_report_vat_c_tax" model="account.report.expression">
+                        <field name="label">tax</field>
+                        <field name="engine">aggregation</field>
+                        <field name="formula">AZ_VAT_A.tax - AZ_VAT_B.tax</field>
+                    </record>
+                </field>
+            </record>
+        </field>
+    </record>
+
+    <!-- Withholding taxes (ödəmə mənbəyində tutulan vergilər): what was withheld on vendor bills -->
+    <record id="tax_report_wht" model="account.report">
+        <field name="name">Withholding Taxes (ödəmə mənbəyində)</field>
+        <field name="root_report_id" ref="account.generic_tax_report"/>
+        <field name="country_id" ref="base.az"/>
+        <field name="availability_condition">country</field>
+        <field name="column_ids">
+            <record id="tax_report_wht_col_net" model="account.report.column">
+                <field name="name">Paid amount</field>
+                <field name="expression_label">net</field>
+            </record>
+            <record id="tax_report_wht_col_tax" model="account.report.column">
+                <field name="name">Withheld</field>
+                <field name="expression_label">tax</field>
+            </record>
+        </field>
+        <field name="line_ids">
+            <record id="tax_report_wht_nonresident" model="account.report.line">
+                <field name="name">Payments to non-residents, 10%</field>
+                <field name="code">AZ_WHT_NR</field>
+                <field name="expression_ids">
+                    <record id="tax_report_wht_nonresident_net" model="account.report.expression">
+                        <field name="label">net</field>
+                        <field name="engine">tax_tags</field>
+                        <field name="formula">AZ wht nonresident base</field>
+                    </record>
+                    <record id="tax_report_wht_nonresident_tax" model="account.report.expression">
+                        <field name="label">tax</field>
+                        <field name="engine">tax_tags</field>
+                        <field name="formula">AZ wht nonresident tax</field>
+                    </record>
+                </field>
+            </record>
+            <record id="tax_report_wht_dividend" model="account.report.line">
+                <field name="name">Dividends, 10%</field>
+                <field name="code">AZ_WHT_DIV</field>
+                <field name="expression_ids">
+                    <record id="tax_report_wht_dividend_net" model="account.report.expression">
+                        <field name="label">net</field>
+                        <field name="engine">tax_tags</field>
+                        <field name="formula">AZ wht dividend base</field>
+                    </record>
+                    <record id="tax_report_wht_dividend_tax" model="account.report.expression">
+                        <field name="label">tax</field>
+                        <field name="engine">tax_tags</field>
+                        <field name="formula">AZ wht dividend tax</field>
+                    </record>
+                </field>
+            </record>
+            <record id="tax_report_wht_interest" model="account.report.line">
+                <field name="name">Interest, 10%</field>
+                <field name="code">AZ_WHT_INT</field>
+                <field name="expression_ids">
+                    <record id="tax_report_wht_interest_net" model="account.report.expression">
+                        <field name="label">net</field>
+                        <field name="engine">tax_tags</field>
+                        <field name="formula">AZ wht interest base</field>
+                    </record>
+                    <record id="tax_report_wht_interest_tax" model="account.report.expression">
+                        <field name="label">tax</field>
+                        <field name="engine">tax_tags</field>
+                        <field name="formula">AZ wht interest tax</field>
+                    </record>
+                </field>
+            </record>
+            <record id="tax_report_wht_rent" model="account.report.line">
+                <field name="name">Rent paid to individuals, 14%</field>
+                <field name="code">AZ_WHT_RENT</field>
+                <field name="expression_ids">
+                    <record id="tax_report_wht_rent_net" model="account.report.expression">
+                        <field name="label">net</field>
+                        <field name="engine">tax_tags</field>
+                        <field name="formula">AZ wht rent base</field>
+                    </record>
+                    <record id="tax_report_wht_rent_tax" model="account.report.expression">
+                        <field name="label">tax</field>
+                        <field name="engine">tax_tags</field>
+                        <field name="formula">AZ wht rent tax</field>
+                    </record>
+                </field>
+            </record>
+            <record id="tax_report_wht_total" model="account.report.line">
+                <field name="name">Total withheld</field>
+                <field name="code">AZ_WHT_TOTAL</field>
+                <field name="expression_ids">
+                    <record id="tax_report_wht_total_tax" model="account.report.expression">
+                        <field name="label">tax</field>
+                        <field name="engine">aggregation</field>
+                        <field name="formula">AZ_WHT_NR.tax + AZ_WHT_DIV.tax + AZ_WHT_INT.tax + AZ_WHT_RENT.tax</field>
+                    </record>
+                </field>
+            </record>
+        </field>
+    </record>
+</odoo>
