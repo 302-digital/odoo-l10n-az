@@ -6,6 +6,8 @@
     "version": "19.0.1.0.0",
     "category": "Accounting/Localizations/Account Charts",
     "author": "302 Digital",
+    "maintainer": "302 Digital",
+    "website": "https://302.digital",
     "license": "LGPL-3",
     "countries": ["az"],
     "depends": ["account"],
