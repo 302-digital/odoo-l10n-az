@@ -12,7 +12,7 @@ Maintained by [302 Digital](https://302.digital).
 
 | Module | Description |
 |---|---|
-| [`l10n_az`](l10n_az) | Chart template `az`: 196 accounts in 54 groups (3 official digits + 2 subaccount digits), VAT 18% / 0% / exempt, reverse charge, withholding taxes, 4 fiscal positions, VAT return report |
+| [`l10n_aze`](l10n_aze) | Chart template `az`: 194 accounts in 54 groups (3 official digits + 2 subaccount digits), VAT 18% / 0% / exempt, reverse charge, withholding taxes, 4 fiscal positions, VAT return report |
 
 The chart follows the unified chart of accounts for commercial organisations
 (Ministry of Finance order İ-38 of 18.04.2006, edition of Collegium decision
@@ -22,7 +22,7 @@ the current official form before filing.
 ## Installation
 
 1. Add this repository (branch `20.0`) to your `addons_path`.
-2. Install **Azerbaijan - Accounting** (`l10n_az`); it depends only on `account`.
+2. Install **Azerbaijan - Accounting** (`l10n_aze`); it depends only on `account`.
 3. For a company with country Azerbaijan and currency AZN, open
    *Accounting → Configuration → Settings → Fiscal Localization*, choose
    **Azerbaijan (MinFin unified chart)** and save, before posting any entries.
