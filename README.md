@@ -1,8 +1,8 @@
-# Azerbaijan - Accounting (Odoo 19.0)
+# Azerbaijan - Accounting (Odoo 20.0)
 
 [![License: LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue.svg)](LICENSE)
 
-Accounting localization for Azerbaijan for Odoo 19.0 (Community and Enterprise):
+Accounting localization for Azerbaijan for Odoo 20.0 (Community and Enterprise):
 the unified chart of accounts of the Ministry of Finance, VAT and withholding taxes,
 fiscal positions and a VAT return, with names in Azerbaijani, Russian and English.
 
@@ -21,7 +21,7 @@ the current official form before filing.
 
 ## Installation
 
-1. Add this repository (branch `19.0`) to your `addons_path`.
+1. Add this repository (branch `20.0`) to your `addons_path`.
 2. Install **Azerbaijan - Accounting** (`l10n_az`); it depends only on `account`.
 3. For a company with country Azerbaijan and currency AZN, open
    *Accounting → Configuration → Settings → Fiscal Localization*, choose
