@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo 18.0 l10n_az\n"
+"Project-Id-Version: Odoo 18.0 l10n_aze\n"
 "Language: ru_RU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -9,112 +9,112 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: 302 Digital\n"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_a
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_a
 msgid "A. Taxable operations and output VAT"
 msgstr "А. Облагаемые операции и исходящий НДС"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_a1
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_a1
 msgid "A1. Supplies taxed at 18%"
 msgstr "А1. Поставки, облагаемые по ставке 18%"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_a2
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_a2
 msgid "A2. Zero-rated supplies (export)"
 msgstr "А2. Поставки с нулевой ставкой (экспорт)"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_a3
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_a3
 msgid "A3. VAT-exempt supplies"
 msgstr "А3. Поставки, освобождённые от НДС"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_a4
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_a4
 msgid "A4. Services of non-residents, reverse charge"
 msgstr "А4. Услуги нерезидентов, обратное начисление"
 
-#. module: l10n_az
-#: model:ir.model,name:l10n_az.model_account_chart_template
+#. module: l10n_aze
+#: model:ir.model,name:l10n_aze.model_account_chart_template
 msgid "Account Chart Template"
 msgstr "Шаблон плана счетов"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_b
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_b
 msgid "B. Purchases and deductible input VAT"
 msgstr "B. Закупки и вычитаемый входящий НДС"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_b1
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_b1
 msgid "B1. Purchases with VAT 18%"
 msgstr "B1. Закупки с НДС 18%"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_b2
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_b2
 msgid "B2. Reverse-charge VAT deductible"
 msgstr "B2. Вычитаемый НДС при обратном начислении"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_b3
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_b3
 msgid "B3. Purchases without VAT"
 msgstr "B3. Закупки без НДС"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_vat_c
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_vat_c
 msgid "C. VAT payable (negative: refundable)"
 msgstr "C. Подлежащий уплате НДС (отрицательное значение: к возмещению)"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_wht_dividend
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_wht_dividend
 msgid "Dividends, 10%"
 msgstr "Дивиденды, 10%"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_wht_interest
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_wht_interest
 msgid "Interest, 10%"
 msgstr "Проценты, 10%"
 
-#. module: l10n_az
-#: model:account.report.column,name:l10n_az.tax_report_vat_col_net
+#. module: l10n_aze
+#: model:account.report.column,name:l10n_aze.tax_report_vat_col_net
 msgid "Net"
 msgstr "Чистая сумма"
 
-#. module: l10n_az
-#: model:account.report.column,name:l10n_az.tax_report_wht_col_net
+#. module: l10n_aze
+#: model:account.report.column,name:l10n_aze.tax_report_wht_col_net
 msgid "Paid amount"
 msgstr "Выплаченная сумма"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_wht_nonresident
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_wht_nonresident
 msgid "Payments to non-residents, 10%"
 msgstr "Выплаты нерезидентам, 10%"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_wht_rent
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_wht_rent
 msgid "Rent paid to individuals, 14%"
 msgstr "Аренда, уплаченная физическим лицам, 14%"
 
-#. module: l10n_az
-#: model:account.report.line,name:l10n_az.tax_report_wht_total
+#. module: l10n_aze
+#: model:account.report.line,name:l10n_aze.tax_report_wht_total
 msgid "Total withheld"
 msgstr "Всего удержано"
 
-#. module: l10n_az
-#: model:account.report.column,name:l10n_az.tax_report_vat_col_tax
+#. module: l10n_aze
+#: model:account.report.column,name:l10n_aze.tax_report_vat_col_tax
 msgid "VAT"
 msgstr "НДС"
 
-#. module: l10n_az
-#: model:account.report,name:l10n_az.tax_report_vat
+#. module: l10n_aze
+#: model:account.report,name:l10n_aze.tax_report_vat
 msgid "VAT Return (ƏDV bəyannaməsi)"
 msgstr "Декларация по НДС (ƏDV bəyannaməsi)"
 
-#. module: l10n_az
-#: model:account.report.column,name:l10n_az.tax_report_wht_col_tax
+#. module: l10n_aze
+#: model:account.report.column,name:l10n_aze.tax_report_wht_col_tax
 msgid "Withheld"
 msgstr "Удержано"
 
-#. module: l10n_az
-#: model:account.report,name:l10n_az.tax_report_wht
+#. module: l10n_aze
+#: model:account.report,name:l10n_aze.tax_report_wht
 msgid "Withholding Taxes (ödəmə mənbəyində)"
 msgstr "Налоги, удерживаемые у источника"
